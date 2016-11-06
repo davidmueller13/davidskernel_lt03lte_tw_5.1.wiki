@@ -1,6 +1,6 @@
--Linux 3.4.112
+-Linux 3.4.113
 
--Compiled with UberTC 4.9 with optimiziation flags (Graphite, Ofast...)
+-Compiled with UberTC 4.9 with optimiziation flags (Ofast...)
 
 -SELinux Permissive
 
@@ -10,4 +10,4 @@
 
 -KCAL Support
 
--CRC disabled
+-Many Tweaks like: CRC disabled, enhance power efficiency from Nvidia, always disable digitizer if pen inserted, 
