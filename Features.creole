@@ -10,4 +10,6 @@
 
 -KCAL Support
 
--Many Tweaks like: CRC disabled, enhance power efficiency from Nvidia, always disable digitizer if pen inserted, 
+-Power Efficient Workqueues
+
+-Many Tweaks like: CRC disabled, enhance power efficiency from Nvidia, always disable digitizer if pen inserted
