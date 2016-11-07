@@ -4,6 +4,8 @@
 
 -SELinux Permissive
 
+-ARCH Power enabled and Gentle Fair Sleepers disabled
+
 -Powersuspend
 
 -Andreno Idler
