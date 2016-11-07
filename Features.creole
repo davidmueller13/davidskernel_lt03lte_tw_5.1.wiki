@@ -1,6 +1,6 @@
 -Linux 3.4.113
 
--Compiled with UberTC 4.9 with optimiziation flags (Ofast...)
+-Compiled with UberTC 4.9.4 with optimiziations (Ofast, pipe...), XZ compression
 
 -SELinux Permissive
 
@@ -12,4 +12,4 @@
 
 -Power Efficient Workqueues
 
--Many Tweaks like: CRC disabled, enhance power efficiency from Nvidia, always disable digitizer if pen inserted
+-Many Tweaks like: CRC disabled, enhance power efficiency from Nvidia, always disable digitizer if pen inserted...
