@@ -12,6 +12,8 @@
 
 -KCAL Support
 
+-FSync Support
+
 -Power Efficient Workqueues
 
 -Many Tweaks like: CRC disabled, enhance power efficiency from Nvidia, always disable digitizer if pen inserted...
