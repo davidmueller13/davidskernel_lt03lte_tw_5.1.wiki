@@ -8,6 +8,8 @@
 
 -Powersuspend
 
+-Switchable Logger
+
 -Andreno Idler
 
 -KCAL Support
