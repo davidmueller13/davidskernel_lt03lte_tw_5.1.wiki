@@ -4,7 +4,7 @@
 
 -SELinux Permissive
 
--ARCH Power enabled and Gentle Fair Sleepers disabled
+-Switchable Arch Power (enabled per default) and Gentle Fair Sleepers
 
 -Powersuspend
 
